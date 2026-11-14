@@ -35,7 +35,7 @@ export default {
 
       await sock.sendMessage(msg.chat, { image: thumbBuffer, caption }, { quoted: msg })
 
-      const dlEndpoint = `${api.url2}/dl/ytmp3?url=${encodeURIComponent(url)}&key=${api.key2}`
+      const dlEndpoint = `${api.url}/dl/ytmp3?url=${encodeURIComponent(url)}&key=${api.key}`
       const resDl = await fetch(dlEndpoint).then(r => r.json())
       if (!resDl?.status || !resDl.data?.dl) {
         return msg.reply("《✧》 No se pudo descargar el *audio*, intenta más tarde.")
