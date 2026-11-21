@@ -23,7 +23,7 @@ global.mess = {
 }
 
 global.my = {
-ch: "120363407128588763@newsletter"
+ch: "120363429821323759@newsletter"
 }
 
 let file = fileURLToPath(import.meta.url)
