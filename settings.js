@@ -8,7 +8,7 @@ global.api = {
   url: 'https://api.stellarwa.xyz',
   key: 'proyectsV2', //consigue tu key en las webs puto pobre
   url2: 'https://api.evogb.org',
-  key2: 'putostodos'
+  key2: 'Putostodos'
 }
 
 global.msgglobal = '✿⸝꙳.˖ Ocurrió un problema, contacte al creador'
