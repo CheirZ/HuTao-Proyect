@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node index.js"
+    "start": "NODE_OPTIONS=--max-http-header-size=32768 npx tsx index.js"
   },
   "imports": {
     "#serialize": "./lib/serialize.js",
